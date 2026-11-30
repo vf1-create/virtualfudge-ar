@@ -2,6 +2,8 @@
 
 **Live:** https://vf1-create.github.io/virtualfudge-ar/ · **Promo kit:** https://vf1-create.github.io/virtualfudge-ar/tools/kit.html
 
+**Taking this over?** Start with [docs/HANDOVER.md](docs/HANDOVER.md): accounts, everyday changes and the dates to act on.
+
 A face-tracking AR selfie experience for the Virtual Fudge holiday season, served from your own hosting.
 No app to install, no Meta Spark / Snap / 8th Wall account, no third-party scripts or CDNs, and no tracking you didn't add yourself.
 

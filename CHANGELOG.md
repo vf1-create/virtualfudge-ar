@@ -2,6 +2,9 @@
 
 What changed, day by day (Eastern time). Live: https://vf1-create.github.io/virtualfudge-ar/
 
+## Mon Nov 30
+- Handover note for Josh (`docs/HANDOVER.md`): where everything lives, the one account to take over, everyday changes, and the dates to act on (Dec 1, early January, Feb 28). Linked from the top of the README. Docs only.
+
 ## Tue Nov 17
 - Housekeeping before public posting: the note on the link-preview tags was out of date (it still said to make the preview image link absolute, done Oct 20). It now says what to change if the filter moves to its own domain, so shared links keep previewing the right address. No visible change.
 
