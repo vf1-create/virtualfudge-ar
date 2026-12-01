@@ -2,6 +2,9 @@
 
 What changed, day by day (Eastern time). Live: https://vf1-create.github.io/virtualfudge-ar/
 
+## Tue Dec 1
+- Final handover pass: the note now records the state of the project, how to take a pitch demo offline, and the social audit fixes in full. Docs only.
+
 ## Mon Nov 30
 - Handover note for Josh (`docs/HANDOVER.md`): where everything lives, the one account to take over, everyday changes, and the dates to act on (Dec 1, early January, Feb 28). Linked from the top of the README. Docs only.
 

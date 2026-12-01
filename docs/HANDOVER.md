@@ -7,7 +7,9 @@ For Josh. Everything needed to keep the holiday filter running after Dec 4. Deta
 - **Live:** https://vf1-create.github.io/virtualfudge-ar/ (press link: `?src=press`, event tablet: `?booth`)
 - **Promo kit** (QR codes, posts, Stories, posters, NFC): https://vf1-create.github.io/virtualfudge-ar/tools/kit.html
 - **Code:** GitHub `vf1-create/virtualfudge-ar`, branch `main`. Every push to `main` goes live through GitHub Pages in about a minute.
-- **Shared repo:** the folder `a/` is the separate Roland demo. Leave it alone when editing the filter.
+- **Shared repo:** the folder `a/` holds private pitch demos (currently Roland). Leave it alone when editing the filter. To take a demo offline: `node tools/remove-activation.js roland`, then push.
+- **State on Dec 1:** no open bugs. Last site change Nov 17, with all 120 automated checks passing. `main` is the only branch that matters; `audit-fixes-wip` is an old copy of it and can be deleted on GitHub's Branches page.
+- **Also in the repo:** `README.md` (setup, hosting, promo kit, booth mode), `CHANGELOG.md` (every change, day by day), `docs/audit.md` (October quality audit, all 69 findings fixed).
 
 ## Accounts to take over
 
@@ -29,7 +31,10 @@ For Josh. Everything needed to keep the holiday filter running after Dec 4. Deta
 ## Open decisions
 
 - **Own domain** (for example `ar.virtualfudge.com`): one DNS record plus GitHub Pages settings. Then update the two link-preview tags in `index.html` and the paths in `404.html` (both covered in the README).
-- **Social and listings fixes** from the Nov 18 audit: prices showing on DesignRush, two handle spellings (`@virtual_fudge` and `@virtualfudge`), mismatched company facts across directories.
+- **Social and listings fixes** from the Nov 18 audit:
+  - DesignRush shows a $25k–$50k minimum and $200/hr; hide both in its dashboard.
+  - Two handle spellings: Instagram, X and Threads are `@virtual_fudge`; TikTok, Facebook, LinkedIn and YouTube are `virtualfudge`. The filter tags `@Virtual_Fudge`, so TikTok captions should tag `@virtualfudge`.
+  - Team size and founding year differ across LinkedIn, Clutch, GoodFirms and DesignRush; pick the true ones and fix all four.
 
 ## What stops on Dec 4
 
