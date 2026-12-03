@@ -6,6 +6,7 @@ For Josh. Everything needed to keep the holiday filter running after Dec 4. Deta
 
 - **Live:** https://vf1-create.github.io/virtualfudge-ar/ (press link: `?src=press`, event tablet: `?booth`)
 - **Promo kit** (QR codes, posts, Stories, posters, NFC): https://vf1-create.github.io/virtualfudge-ar/tools/kit.html
+- **Docs in Drive:** Marketing shared drive › Current Demos, Media › Sweetest Season Holiday AR Filter (2026): this note, the launch copy (press release, post, offer) and the social audit. https://drive.google.com/drive/folders/1ZquyZjJnMn04iY5LZqCWNq0HGyklmqMo
 - **Code:** GitHub `vf1-create/virtualfudge-ar`, branch `main`. Every push to `main` goes live through GitHub Pages in about a minute.
 - **Shared repo:** the folder `a/` holds private pitch demos (currently Roland). Leave it alone when editing the filter. To take a demo offline: `node tools/remove-activation.js roland`, then push.
 - **State on Dec 1:** no open bugs. Last site change Nov 17, with all 120 automated checks passing. `main` is the only branch that matters; `audit-fixes-wip` is an old copy of it and can be deleted on GitHub's Branches page.

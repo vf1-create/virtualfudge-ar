@@ -2,6 +2,9 @@
 
 What changed, day by day (Eastern time). Live: https://vf1-create.github.io/virtualfudge-ar/
 
+## Thu Dec 3
+- Handover note points to the filter's folder in the Marketing shared drive (handover, launch copy, social audit). Docs only.
+
 ## Tue Dec 1
 - Final handover pass: the note now records the state of the project, how to take a pitch demo offline, and the social audit fixes in full. Docs only.
 
